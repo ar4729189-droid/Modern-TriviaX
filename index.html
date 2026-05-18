@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizezz Project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="logo">Logic<span>Flow</span></div>
+        <nav class="nav-links">
+            <a href="#">Home</a>
+            <a href="#" class="active">Quiz</a>
+            <a href="#">Leaderboard</a>
+        </nav>
+    </header>
+    <div class="container-">
+        <div class="left-container">
+            <div class="quiz-card" id="quiz-card">
+                <div id="question-text">Loading question...</div>
+                <div class="options-container" id="options-container"></div>
+                <div class="controls">
+                    <button class="next-btn" id="next-btn">Next Question →</button>
+                </div>
+            </div>
+            <div class="quiz-card result-screen hide" id="result-card">
+                <h2>Nice work you completed Quiz!</h2>
+                <h5 class="final-score-text" id="final-score-display"></h5>
+                <div class="controls" style="justify-content: center;">
+                    <button onclick="location.reload()" class="next-btn show-block">Restart Quiz</button>
+                </div>
+            </div>
+            <div id="stats-board" class="stats-board">
+                <button class="quiz-btn" id="main-start-btn" onclick="startActualQuiz()">
+                    Start Quiz
+                </button>
+                <div class="stat-item">
+                    <span>Question</span>
+                    <b id="progress">1/10</b>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 LogicFlow | Built with ❤️ by Abdul Rehman</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
